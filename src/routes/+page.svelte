@@ -1,456 +1,372 @@
 <svelte:head>
-	<title>Amish Dahal | Portfolio</title>
+	<title>Amish Dahal — Personal website</title>
 	<meta
 		name="description"
-		content="A cinematic personal portfolio for Amish Dahal with interests in movies, visual engineering, web projects, and Structure Lab."
+		content="The personal website of Amish Dahal, a Civil Engineering student at IOE Purwanchal Campus, Nepal."
 	/>
+	<meta name="theme-color" content="#f7f6f2" />
 </svelte:head>
 
-<section class="hero" aria-labelledby="page-title">
-	<img
-		class="hero-image"
-		src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1800&q=85"
-		alt="Rows of cinema seats facing a glowing movie screen"
-	/>
-	<div class="hero-shade"></div>
-	<div class="hero-content">
-		<p class="eyebrow">Portfolio / movies / engineering / web</p>
-		<h1 id="page-title">Amish Dahal</h1>
-		<p class="intro">
-			A personal space for the things I make and the things I like: cinematic stories,
-			visual explanations, unfinished experiments, and small web projects that keep getting better.
-		</p>
-		<div class="hero-actions" aria-label="Primary actions">
-			<a class="button primary" href="#projects">See projects</a>
-			<a class="button secondary" href="https://www.instagram.com/amish_dahal/" rel="noreferrer" target="_blank">Instagram</a>
-			<a class="button ghost" href="https://www.facebook.com/amishdahal69" rel="noreferrer" target="_blank">Facebook</a>
-		</div>
-	</div>
-	<div class="hero-strip" aria-hidden="true">
-		<span>Films</span>
-		<span>Visual ideas</span>
-		<span>Learning by building</span>
-	</div>
-</section>
-
-<section class="section-block intro-block" id="about" aria-labelledby="about-title">
-	<div class="section-heading">
-		<p class="eyebrow">About</p>
-		<h2 id="about-title">Not a boring resume page. More like a place to collect taste, work, and progress.</h2>
-	</div>
-	<p>
-		I am using this portfolio to show what I am interested in and what I am building. The
-		center of it is simple: movies and visual storytelling on one side, engineering and web
-		tools on the other. Some things here are finished, some are rough, and the rough ones are
-		part of the point.
-	</p>
-</section>
-
-<section class="section-block" id="interests" aria-labelledby="interests-title">
-	<div class="section-heading wide">
-		<p class="eyebrow">Interests</p>
-		<h2 id="interests-title">The mix.</h2>
-	</div>
-
-	<div class="interest-grid">
-		<article class="interest-card movie-card">
-			<img
-				src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1100&q=85"
-				alt="Movie production camera in a dark scene"
-			/>
-			<div>
-				<span>01</span>
-				<h3>Movies</h3>
-				<p>Stories, atmosphere, characters, music, shots, edits: movies are the interest that gives the page its mood.</p>
-			</div>
-		</article>
-
-		<article class="interest-card">
-			<img
-				src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=85"
-				alt="Architectural structure with strong lines and geometry"
-			/>
-			<div>
-				<span>02</span>
-				<h3>Engineering ideas</h3>
-				<p>I like concepts that become easier when they are drawn clearly: forces, diagrams, structure, and cause-effect thinking.</p>
-			</div>
-		</article>
-
-		<article class="interest-card web-card">
-			<img
-				src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=85"
-				alt="Laptop showing code on a desk"
-			/>
-			<div>
-				<span>03</span>
-				<h3>Web projects</h3>
-				<p>Small pages, tools, experiments, broken ideas that slowly turn into better ones. That is the fun part.</p>
-			</div>
-		</article>
-	</div>
-</section>
-
-<section class="section-block socials" aria-labelledby="socials-title">
-	<div class="section-heading">
-		<p class="eyebrow">Socials</p>
-		<h2 id="socials-title">More of the taste outside the site.</h2>
-		<p>Follow the public profiles for posts, reposts, updates, and whatever I am into lately.</p>
-	</div>
-	<div class="social-list">
-		<a href="https://www.instagram.com/amish_dahal/" rel="noreferrer" target="_blank">Instagram</a>
-		<a href="https://www.facebook.com/amishdahal69" rel="noreferrer" target="_blank">Facebook</a>
-	</div>
-</section>
-
-<section class="section-block" id="projects" aria-labelledby="projects-title">
-	<div class="section-heading wide">
-		<p class="eyebrow">Projects</p>
-		<h2 id="projects-title">The build log.</h2>
-		<p>The old homepage project now lives here, where it belongs: as one project inside the wider portfolio.</p>
-	</div>
-
-	<article class="project-card">
-		<div class="project-media">
-			<img
-				src="https://images.unsplash.com/photo-1581091215367-59ab6b8e8a88?auto=format&fit=crop&w=1300&q=85"
-				alt="Engineering workspace with technical tools and plans"
-			/>
-			<span class="status-tag">Unfinished</span>
-		</div>
-		<div class="project-copy">
-			<p class="eyebrow">Structure Lab</p>
-			<h3>A visual study tool for AFD, SFD, and BMD.</h3>
-			<p>
-				Structure Lab is a student-friendly structural mechanics project for learning free body
-				diagrams, axial force diagrams, shear force diagrams, bending moment diagrams, and
-				tension or compression in members.
+<div class="page-shell">
+	<section class="hero" aria-labelledby="page-title">
+		<p class="eyebrow"><span class="eyebrow-line"></span> Personal website · Nepal</p>
+		<h1 id="page-title">Amish<br /><span>Dahal.</span></h1>
+		<div class="hero-bottom">
+			<p class="intro">
+				Civil Engineering student at IOE Purwanchal Campus.
+				Interested in learning how things work, asking better questions,
+				and making useful things along the way.
 			</p>
-			<a class="button primary" href="/structure-lab.html">Open Structure Lab</a>
+			<a class="text-link" href="mailto:081bce012@ioepc.edu.np">
+				Get in touch <span aria-hidden="true">↗</span>
+			</a>
 		</div>
-	</article>
-</section>
+		<div class="hero-index" aria-hidden="true">
+			<span>01</span>
+			<span>—</span>
+			<span>INTRODUCTION</span>
+		</div>
+	</section>
+
+	<section class="about section" id="about" aria-labelledby="about-title">
+		<div class="section-meta">
+			<span>01 / ABOUT</span>
+			<span class="meta-rule"></span>
+		</div>
+		<div class="section-content">
+			<h2 id="about-title">A little about me.</h2>
+			<div class="about-copy">
+				<p>
+					I’m Amish, an undergraduate Civil Engineering student at the
+					Institute of Engineering, Purwanchal Campus in Dharan, Nepal.
+				</p>
+				<p>
+					This website is my small corner of the internet. A simple place
+					to introduce myself, share what I’m learning, and leave room
+					for whatever I make next.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="now section" aria-labelledby="now-title">
+		<div class="section-meta">
+			<span>02 / CURRENTLY</span>
+			<span class="meta-rule"></span>
+		</div>
+		<div class="section-content now-content">
+			<h2 id="now-title">In progress.</h2>
+			<p>
+				Studying Civil Engineering, building my understanding one subject
+				at a time, and exploring ideas beyond the classroom.
+			</p>
+			<div class="now-note">
+				<span class="note-dot" aria-hidden="true"></span>
+				<span>Open to learning, collaboration, and good conversations.</span>
+			</div>
+		</div>
+	</section>
+
+	<section class="contact section" id="contact" aria-labelledby="contact-title">
+		<div class="section-meta">
+			<span>03 / CONTACT</span>
+			<span class="meta-rule"></span>
+		</div>
+		<div class="section-content">
+			<h2 id="contact-title">Say hello.</h2>
+			<p class="contact-intro">For a conversation, an opportunity, or just to connect.</p>
+			<a class="email-link" href="mailto:081bce012@ioepc.edu.np">
+				081bce012@ioepc.edu.np <span aria-hidden="true">↗</span>
+			</a>
+			<div class="social-links" aria-label="Social media">
+				<a href="https://www.instagram.com/amish_dahal/" target="_blank" rel="noreferrer">
+					Instagram <span aria-hidden="true">↗</span>
+				</a>
+				<a href="https://www.facebook.com/amishdahal69" target="_blank" rel="noreferrer">
+					Facebook <span aria-hidden="true">↗</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<div class="page-end">
+		<span>AMISH DAHAL</span>
+		<span>MADE WITH INTENTION.</span>
+		<a href="#page-title">BACK TO TOP ↑</a>
+	</div>
+</div>
 
 <style>
 	:global(html) {
 		scroll-behavior: smooth;
+		scroll-padding-top: 6rem;
+	}
+
+	.page-shell {
+		width: 100%;
 	}
 
 	.hero {
 		position: relative;
-		min-height: min(760px, calc(100vh - 4.5rem));
-		display: grid;
-		align-items: end;
-		isolation: isolate;
-		overflow: hidden;
-		border-radius: 0 0 8px 8px;
-		margin-inline: calc(50% - 50vw);
-		padding: clamp(4rem, 10vw, 7rem) max(1rem, calc((100vw - 72rem) / 2)) 2rem;
-		background: #090b10;
+		display: flex;
+		min-height: min(760px, calc(100svh - 5rem));
+		flex-direction: column;
+		justify-content: center;
+		padding: clamp(5rem, 13vw, 10rem) 0 clamp(4rem, 8vw, 6rem);
 	}
 
-	.hero-image,
-	.hero-shade {
-		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
-	}
-
-	.hero-image {
-		z-index: -3;
-		object-fit: cover;
-	}
-
-	.hero-shade {
-		z-index: -2;
-		background:
-			linear-gradient(90deg, rgb(5 8 13 / 95%) 0%, rgb(5 8 13 / 72%) 43%, rgb(5 8 13 / 28%) 100%),
-			linear-gradient(0deg, #090b10 0%, rgb(9 11 16 / 0%) 42%);
-	}
-
-	.hero-content {
-		max-width: 58rem;
-		padding-bottom: clamp(2rem, 6vw, 5rem);
+	.eyebrow,
+	.section-meta,
+	.hero-index,
+	.page-end,
+	.now-note {
+		font-family: var(--font-mono);
+		font-size: 0.68rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
 	}
 
 	.eyebrow {
-		margin: 0 0 0.85rem;
-		color: #f4b35e;
-		font-size: 0.78rem;
-		font-weight: 850;
-		letter-spacing: 0.14em;
-		text-transform: uppercase;
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin: 0 0 clamp(2.2rem, 6vw, 4rem);
+		color: var(--color-muted);
+	}
+
+	.eyebrow-line {
+		width: 2.25rem;
+		height: 1px;
+		background: var(--color-accent);
 	}
 
 	h1,
 	h2,
-	h3,
 	p {
 		margin-top: 0;
 	}
 
 	h1 {
-		max-width: 11ch;
-		margin-bottom: 1rem;
-		color: #ffffff;
-		font-size: clamp(4rem, 14vw, 10.5rem);
-		font-weight: 900;
-		line-height: 0.84;
-		text-align: left;
+		margin: 0;
+		color: var(--color-text);
+		font-family: var(--font-display);
+		font-size: clamp(5.5rem, 17vw, 13.5rem);
+		font-weight: 500;
+		letter-spacing: -0.085em;
+		line-height: 0.76;
 	}
 
-	h2 {
-		margin-bottom: 1rem;
-		color: #fff8ed;
-		font-size: clamp(2.4rem, 6vw, 5rem);
-		font-weight: 900;
-		line-height: 0.95;
+	h1 span {
+		color: var(--color-accent);
+		font-style: italic;
+		font-weight: 400;
 	}
 
-	h3 {
-		margin-bottom: 0.8rem;
-		color: #ffffff;
-		font-size: clamp(1.55rem, 3vw, 2.6rem);
-		font-weight: 850;
-		line-height: 1;
-	}
-
-	.intro,
-	.intro-block p,
-	.section-heading p,
-	.interest-card p,
-	.project-card p {
-		color: #cbd5e1;
-		font-size: 1.08rem;
-		line-height: 1.75;
+	.hero-bottom {
+		display: flex;
+		align-items: end;
+		justify-content: space-between;
+		gap: 2rem;
+		margin-top: clamp(3rem, 8vw, 6rem);
 	}
 
 	.intro {
-		max-width: 48rem;
-		font-size: clamp(1.1rem, 2vw, 1.35rem);
+		max-width: 29rem;
+		margin: 0;
+		color: var(--color-muted);
+		font-size: clamp(1rem, 1.6vw, 1.18rem);
+		line-height: 1.8;
 	}
 
-	.hero-actions,
-	.social-list {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.75rem;
-		align-items: center;
-	}
-
-	.hero-actions {
-		margin-top: 1.8rem;
-	}
-
-	.button,
-	.social-list a {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		min-height: 3rem;
-		border: 1px solid rgb(255 255 255 / 22%);
-		border-radius: 8px;
-		padding: 0 1.1rem;
-		font-weight: 850;
-		text-decoration: none;
-		transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
-	}
-
-	.button:hover,
-	.social-list a:hover {
-		transform: translateY(-2px);
+	.text-link,
+	.email-link {
+		color: var(--color-text);
 		text-decoration: none;
 	}
 
-	.primary,
-	.social-list a:first-child {
-		background: #f4b35e;
-		border-color: #f4b35e;
-		color: #111827;
+	.text-link {
+		flex: 0 0 auto;
+		border-bottom: 1px solid var(--color-accent);
+		padding-bottom: 0.45rem;
+		font-size: 0.9rem;
 	}
 
-	.secondary,
-	.social-list a:last-child {
-		background: rgb(255 255 255 / 10%);
-		color: #ffffff;
+	.text-link span,
+	.email-link span,
+	.social-links span {
+		color: var(--color-accent);
 	}
 
-	.ghost {
-		background: transparent;
-		color: #ffffff;
-	}
-
-	.hero-strip {
+	.hero-index {
 		display: flex;
-		flex-wrap: wrap;
-		gap: 0.65rem;
-		border-top: 1px solid rgb(255 255 255 / 16%);
-		padding-top: 1rem;
-		color: #e5e7eb;
-		font-size: 0.82rem;
-		font-weight: 800;
-		letter-spacing: 0.08em;
-		text-transform: uppercase;
+		gap: 0.8rem;
+		align-items: center;
+		margin-top: clamp(3rem, 8vw, 6rem);
+		color: var(--color-faint);
 	}
 
-	.hero-strip span {
-		border: 1px solid rgb(255 255 255 / 18%);
-		border-radius: 999px;
-		padding: 0.45rem 0.75rem;
-		background: rgb(255 255 255 / 7%);
-	}
-
-	.section-block {
-		padding: clamp(4rem, 8vw, 7rem) 0;
-		border-top: 1px solid rgb(255 255 255 / 9%);
-	}
-
-	.intro-block {
+	.section {
 		display: grid;
-		gap: 2rem;
-		align-items: start;
+		grid-template-columns: minmax(7rem, 0.34fr) minmax(0, 1fr);
+		gap: clamp(1.5rem, 5vw, 5rem);
+		border-top: 1px solid var(--color-line);
+		padding: clamp(3.5rem, 8vw, 6.5rem) 0;
 	}
 
-	.section-heading {
-		max-width: 42rem;
-	}
-
-	.section-heading.wide {
-		max-width: 64rem;
-	}
-
-	.interest-grid {
-		display: grid;
-		grid-template-columns: 1fr;
+	.section-meta {
+		display: flex;
+		align-items: flex-start;
 		gap: 1rem;
+		padding-top: 0.55rem;
+		color: var(--color-muted);
+		white-space: nowrap;
 	}
 
-	.interest-card,
-	.project-card,
-	.socials {
-		border: 1px solid rgb(255 255 255 / 12%);
-		border-radius: 8px;
-		background: rgb(255 255 255 / 5%);
-		box-shadow: 0 30px 90px rgb(0 0 0 / 26%);
+	.meta-rule {
+		width: 2rem;
+		height: 1px;
+		margin-top: 0.42rem;
+		background: var(--color-line-strong);
 	}
 
-	.interest-card {
+	.section-content h2 {
+		margin-bottom: 1.8rem;
+		color: var(--color-text);
+		font-family: var(--font-display);
+		font-size: clamp(2.8rem, 6vw, 5.3rem);
+		font-weight: 400;
+		letter-spacing: -0.065em;
+		line-height: 0.98;
+	}
+
+	.about-copy {
 		display: grid;
-		overflow: hidden;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 2rem;
+		max-width: 48rem;
 	}
 
-	.interest-card img {
-		width: 100%;
-		height: 18rem;
-		object-fit: cover;
+	.about-copy p,
+	.now-content > p,
+	.contact-intro {
+		margin: 0;
+		color: var(--color-muted);
+		font-size: 1rem;
+		line-height: 1.9;
 	}
 
-	.interest-card div {
-		padding: 1.25rem;
+	.now-content > p {
+		max-width: 37rem;
 	}
 
-	.interest-card span {
-		display: inline-flex;
-		margin-bottom: 1rem;
-		color: #67e8f9;
-		font-weight: 900;
-		letter-spacing: 0.1em;
-	}
-
-	.socials {
-		display: grid;
-		gap: 1.25rem;
+	.now-note {
+		display: flex;
 		align-items: center;
-		padding: clamp(1.25rem, 4vw, 2rem);
+		gap: 0.75rem;
+		margin-top: 2.5rem;
+		color: var(--color-muted);
+		letter-spacing: 0.06em;
+		text-transform: none;
 	}
 
-	.project-card {
-		display: grid;
-		overflow: hidden;
+	.note-dot {
+		width: 0.45rem;
+		height: 0.45rem;
+		border-radius: 50%;
+		background: var(--color-accent);
+		box-shadow: 0 0 0 4px var(--color-accent-soft);
 	}
 
-	.project-media {
-		position: relative;
-		min-height: 19rem;
+	.contact-intro {
+		margin-bottom: 1.6rem;
 	}
 
-	.project-media img {
-		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	.project-media::after {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: linear-gradient(180deg, rgb(9 11 16 / 5%), rgb(9 11 16 / 72%));
-	}
-
-	.status-tag {
-		position: absolute;
-		left: 1rem;
-		top: 1rem;
-		z-index: 1;
+	.email-link {
 		display: inline-flex;
 		align-items: center;
-		min-height: 1.95rem;
-		border: 1px solid #f4b35e;
-		border-radius: 999px;
-		padding: 0 0.78rem;
-		background: rgb(9 11 16 / 78%);
-		color: #f4b35e;
-		font-size: 0.76rem;
-		font-weight: 900;
-		letter-spacing: 0.1em;
-		text-transform: uppercase;
+		gap: 0.7rem;
+		border-bottom: 1px solid var(--color-line-strong);
+		padding-bottom: 0.6rem;
+		font-family: var(--font-display);
+		font-size: clamp(1.2rem, 3vw, 2rem);
+		letter-spacing: -0.035em;
+		overflow-wrap: anywhere;
 	}
 
-	.project-copy {
-		padding: clamp(1.35rem, 4vw, 2.5rem);
+	.social-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.6rem;
+		margin-top: 2.5rem;
 	}
 
-	.project-copy .button {
-		margin-top: 0.5rem;
+	.social-links a,
+	.page-end a {
+		color: var(--color-muted);
+		font-size: 0.82rem;
+		text-decoration: none;
+		transition: color 160ms ease;
 	}
 
-	@media (min-width: 760px) {
-		.intro-block,
-		.socials {
-			grid-template-columns: minmax(0, 0.85fr) minmax(18rem, 1fr);
-		}
-
-		.interest-grid {
-			grid-template-columns: repeat(3, minmax(0, 1fr));
-		}
-
-		.movie-card {
-			transform: translateY(2rem);
-		}
-
-		.web-card {
-			transform: translateY(4rem);
-		}
-
-		.project-card {
-			grid-template-columns: minmax(22rem, 0.92fr) minmax(0, 1fr);
-		}
-
-		.project-media {
-			min-height: 31rem;
-		}
+	.social-links a:hover,
+	.page-end a:hover,
+	.text-link:hover,
+	.email-link:hover {
+		color: var(--color-accent);
 	}
 
-	@media (max-width: 560px) {
+	.page-end {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		border-top: 1px solid var(--color-line);
+		padding: 1.5rem 0 2rem;
+		color: var(--color-faint);
+		font-size: 0.6rem;
+	}
+
+	.page-end a {
+		font: inherit;
+	}
+
+	@media (max-width: 640px) {
 		.hero {
-			min-height: 680px;
+			min-height: 690px;
+			min-height: min(690px, calc(100svh - 4.5rem));
 		}
 
-		.interest-card img {
-			height: 14rem;
+		h1 {
+			font-size: clamp(5rem, 21vw, 8rem);
+		}
+
+		.hero-bottom {
+			align-items: flex-start;
+			flex-direction: column;
+			gap: 1.5rem;
+		}
+
+		.section {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+
+		.section-meta {
+			padding-top: 0;
+		}
+
+		.about-copy {
+			grid-template-columns: 1fr;
+			gap: 1rem;
+		}
+
+		.page-end {
+			flex-wrap: wrap;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		:global(html) {
+			scroll-behavior: auto;
 		}
 	}
 </style>
