@@ -1,33 +1,44 @@
 <script>
-	import { page } from '$app/stores';
+	import { onMount } from 'svelte';
+
+	let theme = 'light';
+
+	onMount(() => {
+		const savedTheme = localStorage.getItem('amish-theme');
+		theme = savedTheme === 'dark' ? 'dark' : 'light';
+		document.documentElement.dataset.theme = theme;
+	});
+
+	function toggleTheme() {
+		theme = theme === 'light' ? 'dark' : 'light';
+		document.documentElement.dataset.theme = theme;
+		localStorage.setItem('amish-theme', theme);
+	}
 </script>
 
 <header>
 	<a class="skip-link" href="#main-content">Skip to content</a>
 	<a class="brand" href="/" aria-label="Amish Dahal home">
-		<span aria-hidden="true">AD</span>
+		<span>AD.</span>
 		<strong>Amish Dahal</strong>
 	</a>
 
-	<nav aria-label="Main navigation">
-		<ul>
-			<li aria-current={$page.url.pathname === '/' ? 'page' : undefined}>
-				<a href="/">Home</a>
-			</li>
-			<li>
-				<a href="/#about">About</a>
-			</li>
-			<li>
-				<a href="/#interests">Interests</a>
-			</li>
-			<li>
-				<a href="/#projects">Projects</a>
-			</li>
-			<li>
-				<a class="launch-link" href="/structure-lab.html">Structure Lab</a>
-			</li>
-		</ul>
-	</nav>
+	<div class="header-actions">
+		<nav aria-label="Main navigation">
+			<a href="/#about">About</a>
+			<a href="/#contact">Contact</a>
+		</nav>
+		<button
+			class="theme-toggle"
+			type="button"
+			on:click={toggleTheme}
+			aria-label={theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}
+			title={theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}
+		>
+			<span aria-hidden="true">{theme === 'light' ? '◐' : '☼'}</span>
+			<span class="toggle-label">{theme === 'light' ? 'Dark' : 'Light'}</span>
+		</button>
+	</div>
 </header>
 
 <style>
@@ -36,28 +47,26 @@
 		top: 0;
 		z-index: 20;
 		display: flex;
-		flex-wrap: wrap;
-		gap: 1rem;
+		min-height: 4.6rem;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0.85rem 1rem;
-		border-bottom: 1px solid rgb(255 255 255 / 10%);
-		background: rgb(9 11 16 / 82%);
-		backdrop-filter: blur(18px);
+		gap: 1rem;
+		border-bottom: 1px solid var(--color-line);
+		padding: 0.8rem max(1rem, calc((100vw - 72rem) / 2));
+		background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+		backdrop-filter: blur(16px);
 	}
 
 	.skip-link {
 		position: absolute;
-		left: 1rem;
 		top: 0.5rem;
+		left: 1rem;
 		z-index: 30;
 		transform: translateY(-150%);
-		border-radius: 6px;
-		padding: 0.65rem 0.85rem;
-		background: #f4b35e;
-		color: #111827;
-		font-weight: 850;
-		text-decoration: none;
+		border: 1px solid var(--color-line);
+		padding: 0.6rem 0.8rem;
+		background: var(--color-bg);
+		color: var(--color-text);
 	}
 
 	.skip-link:focus {
@@ -65,78 +74,90 @@
 	}
 
 	.brand {
-		display: flex;
+		display: inline-flex;
 		align-items: center;
-		gap: 0.7rem;
-		color: #ffffff;
+		gap: 0.65rem;
+		color: var(--color-text);
 		text-decoration: none;
 	}
 
 	.brand span {
-		display: inline-flex;
-		width: 2.45rem;
-		height: 2.45rem;
-		align-items: center;
-		justify-content: center;
-		border: 1px solid rgb(244 179 94 / 70%);
-		border-radius: 8px;
-		background: rgb(244 179 94 / 14%);
-		color: #f4b35e;
-		font-weight: 900;
+		color: var(--color-accent);
+		font-family: var(--font-display);
+		font-size: 1.35rem;
+		font-style: italic;
 	}
 
 	.brand strong {
-		font-size: 1rem;
-		line-height: 1;
+		font-size: 0.88rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
 	}
 
+	.header-actions,
 	nav {
 		display: flex;
-		justify-content: center;
-	}
-
-	ul {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.35rem;
 		align-items: center;
-		padding: 0;
-		margin: 0;
-		list-style: none;
+		gap: clamp(0.8rem, 2.5vw, 1.8rem);
 	}
 
-	nav a {
-		display: flex;
+	nav a,
+	.theme-toggle {
+		color: var(--color-muted);
+		font-size: 0.78rem;
+		text-decoration: none;
+		transition: color 160ms ease;
+	}
+
+	nav a:hover,
+	.theme-toggle:hover {
+		color: var(--color-accent);
+	}
+
+	.theme-toggle {
+		display: inline-flex;
+		min-height: 2.2rem;
 		align-items: center;
-		min-height: 2.35rem;
-		border-radius: 8px;
-		padding: 0 0.78rem;
-		color: #d1d5db;
-		font-size: 0.92rem;
-		font-weight: 760;
-		text-decoration: none;
+		gap: 0.45rem;
+		border: 1px solid var(--color-line);
+		border-radius: 999px;
+		padding: 0 0.8rem;
+		background: transparent;
+		cursor: pointer;
 	}
 
-	li[aria-current='page'] a,
-	nav a:hover {
-		background: rgb(255 255 255 / 9%);
-		color: #ffffff;
-		text-decoration: none;
+	.theme-toggle span:first-child {
+		font-size: 1rem;
 	}
 
-	nav a.launch-link {
-		background: #f4b35e;
-		color: #111827;
-	}
-
-	a:focus-visible {
-		outline: 3px solid #67e8f9;
-		outline-offset: 3px;
-	}
-
-	@media (min-width: 720px) {
+	@media (max-width: 460px) {
 		header {
-			padding: 0.85rem 2rem;
+			padding-inline: 1rem;
+		}
+
+		.brand {
+			gap: 0.4rem;
+		}
+
+		.brand strong {
+			font-size: 0.8rem;
+		}
+
+		.header-actions {
+			gap: 0.75rem;
+		}
+
+		nav {
+			gap: 0.75rem;
+		}
+
+		nav a,
+		.theme-toggle {
+			font-size: 0.72rem;
+		}
+
+		.theme-toggle {
+			padding-inline: 0.6rem;
 		}
 	}
 </style>
