@@ -3,6 +3,7 @@
 	import { page } from '$app/stores';
 	import { webVitals } from '$lib/vitals';
 	import Header from './Header.svelte';
+
 	import './styles.css';
 
 	/** @type {import('./$types').LayoutServerData} */
@@ -25,54 +26,53 @@
 	</main>
 
 	<footer>
-		<p>Amish Dahal / movies, engineering ideas, web projects, and unfinished builds.</p>
+		<p>Amish Dahal <span aria-hidden="true">·</span> Civil Engineering student <span aria-hidden="true">·</span> Nepal</p>
 	</footer>
 </div>
 
 <style>
 	.app {
 		display: flex;
-		flex-direction: column;
 		min-height: 100vh;
+		flex-direction: column;
 	}
 
 	main {
-		flex: 1;
-		display: flex;
-		flex-direction: column;
-		padding: 0 1rem;
 		width: 100%;
 		max-width: 72rem;
+		flex: 1;
 		margin: 0 auto;
+		padding: 0 2rem;
 		box-sizing: border-box;
 	}
 
 	footer {
 		display: flex;
-		flex-direction: column;
 		justify-content: center;
-		align-items: center;
-		border-top: 1px solid rgb(255 255 255 / 10%);
-		padding: 1.5rem 1rem;
-		color: #9ca3af;
+		border-top: 1px solid var(--color-line);
+		padding: 1.4rem 1rem;
+		color: var(--color-faint);
 		text-align: center;
 	}
 
 	footer p {
 		margin: 0;
+		font-size: 0.72rem;
+		letter-spacing: 0.02em;
+	}
+
+	footer span {
+		padding-inline: 0.35rem;
+		color: var(--color-accent);
 	}
 
 	main:focus {
 		outline: none;
 	}
 
-	@media (min-width: 480px) {
-		footer {
-			padding: 1.5rem 0;
-		}
-
+	@media (max-width: 480px) {
 		main {
-			padding-inline: 2rem;
+			padding-inline: 1.25rem;
 		}
 	}
 </style>
